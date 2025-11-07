@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About MetroShine | Professional Commercial Cleaning Sydney</title>
+    <meta name="description" content="Learn about MetroShine – Sydney's trusted commercial cleaning company. Founded in 2015, we're professionally certified, locally trusted, and genuinely reliable.">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "MetroShine Commercial Cleaning",
+        "description": "Professional commercial cleaning services in Sydney, founded in 2015",
+        "foundingDate": "2015",
+        "founder": {
+            "@type": "Person",
+            "name": "John"
+        },
+        "telephone": "1300638767",
+        "email": "john@metroshine.com.au",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Hornsby",
+            "addressRegion": "NSW",
+            "addressCountry": "AU"
+        },
+        "areaServed": "Sydney, Australia",
+        "numberOfEmployees": "10-15"
+    }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-blue: #2563eb;
+            --primary-purple: #7c3aed;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --dark-blue: #1e293b;
+            --light-gray: #f8fafc;
+            --success-green: #10b981;
+            --danger-red: #ef4444;
+            --warning-orange: #f59e0b;
+            --text-dark: #0f172a;
+            --text-light: #64748b;
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+            --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: white;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header-top {
+            background: linear-gradient(90deg, var(--primary-blue), var(--primary-purple));
+            padding: 12px 0;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .header-buttons {
+            display: flex;
+            flex-direction: row;
+            gap: 12px;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        
+        .btn-header {
+            background: #00bcd4;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: none;
+            font-family: 'Poppins', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(0, 188, 212, 0.25);
+            cursor: pointer;
+            min-width: 140px;
+        }
+        
+        .btn-header:hover {
+            background: #00acc1;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 188, 212, 0.35);
+        }
+
+        /* Navigation */
+        .header-main {
+            background: white;
+            padding: 20px 0;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-1) border-box;
+        }
+        
+        .header-main .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo a {
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s;
+            position: relative;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-1);
+            transition: width 0.3s;
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .dropdown {
+            position: relative;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: white;
+            min-width: 260px;
+            max-height: 500px;
+            overflow-y: auto;
+            box-shadow: var(--shadow-2xl);
+            border-radius: 12px;
+            z-index: 1000;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-top: 15px;
+            border: 1px solid rgba(0,0,0,0.05);
+            animation: dropdownFade 0.3s ease;
+        }
+        
+        @keyframes dropdownFade {
+            from {
+                opacity: 0;
+                transform: translateX(-50%) translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        .dropdown-content a {
+            display: block;
+            padding: 14px 20px;
+            border-bottom: 1px solid #f1f5f9;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+        
+        .dropdown-content a:hover {
+            background: var(--gradient-1);
+            color: white;
+            padding-left: 25px;
+        }
+
+        /* Hero Section */
+        .about-hero {
+            background: var(--gradient-1);
+            padding: 120px 0 100px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="10" r="2" fill="white" opacity="0.1"/></svg>');
+            opacity: 0.3;
+        }
+
+        .about-hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-hero h1 {
+            font-size: 52px;
+            margin-bottom: 24px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .about-hero .tagline {
+            font-size: 26px;
+            margin-bottom: 30px;
+            font-style: italic;
+            opacity: 0.95;
+        }
+
+        .about-hero p {
+            font-size: 20px;
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: white;
+            padding: 60px 0;
+            margin-top: -40px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 30px;
+            background: var(--light-gray);
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 16px;
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        /* Content Sections */
+        .content-section {
+            padding: 80px 0;
+        }
+
+        .content-section:nth-child(even) {
+            background: var(--light-gray);
+        }
+
+        .content-section h2 {
+            font-size: 40px;
+            margin-bottom: 30px;
+            color: var(--text-dark);
+        }
+
+        .section-intro {
+            max-width: 900px;
+            margin: 0 auto 60px;
+            font-size: 18px;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .story-content {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 17px;
+            line-height: 1.9;
+            color: var(--text-dark);
+        }
+
+        .story-content p {
+            margin-bottom: 25px;
+        }
+
+        .story-content strong {
+            color: var(--primary-purple);
+            font-weight: 700;
+        }
+
+        .highlight-box {
+            background: var(--gradient-1);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px auto;
+            max-width: 800px;
+            text-align: center;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .highlight-box h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .highlight-box p {
+            font-size: 18px;
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        /* Grid Layouts */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.3s;
+            border-left: 5px solid var(--primary-purple);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.8;
+            text-align: left;
+        }
+
+        /* Values Section */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            background: var(--gradient-1);
+            color: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow-xl);
+            transition: all 0.3s;
+        }
+
+        .value-card:nth-child(2) { background: var(--gradient-2); }
+        .value-card:nth-child(3) { background: var(--gradient-3); }
+        .value-card:nth-child(4) { background: var(--gradient-4); }
+        .value-card:nth-child(5) { background: var(--gradient-1); }
+        .value-card:nth-child(6) { background: var(--gradient-2); }
+
+        .value-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .value-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .value-card p {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 16px;
+            line-height: 1.8;
+            text-align: left;
+        }
+
+        /* Qualifications Section */
+        .qualifications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .qual-badge {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            border: 2px solid var(--light-gray);
+            transition: all 0.3s;
+        }
+
+        .qual-badge:hover {
+            border-color: var(--primary-purple);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .qual-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .qual-badge h4 {
+            font-size: 16px;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .qual-badge p {
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        /* Check List */
+        .check-list {
+            max-width: 900px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 15px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .check-icon {
+            color: var(--success-green);
+            font-size: 24px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .check-text {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        .check-text strong {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--text-dark);
+        }
+
+        .check-text span {
+            color: var(--text-light);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--gradient-1);
+            padding: 80px 0;
+            color: white;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .cta-section p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .contact-item {
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .contact-item a:hover {
+            opacity: 0.8;
+        }
+
+        .btn {
+            padding: 16px 36px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            transition: all 0.3s;
+            display: inline-block;
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary-purple);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-purple);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-blue);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer h4 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+
+        .footer a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .about-hero h1 { font-size: 44px; }
+            .content-section h2 { font-size: 36px; }
+            nav ul { gap: 25px; }
+        }
+
+        @media (max-width: 768px) {
+            .about-hero h1 { font-size: 36px; }
+            .about-hero .tagline { font-size: 22px; }
+            .content-section h2 { font-size: 30px; }
+            .content-section { padding: 60px 0; }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .header-main .container {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .feature-grid,
+            .values-grid,
+            .qualifications-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .check-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .about-hero h1 { font-size: 30px; }
+            .about-hero { padding: 80px 0 60px; }
+            .content-section h2 { font-size: 26px; }
+            .container { padding: 0 15px; }
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            .stat-number {
+                font-size: 40px;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .about-hero h1 { font-size: 26px; }
+            .content-section h2 { font-size: 24px; }
+            .feature-card, .value-card { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header-top">
+        <div class="container">
+            <div>📞 Call: 1300 METROSH (1300 638 767) | ✉️ john@metroshine.com.au</div>
+            <div class="header-buttons">
+                <a href="#contact" class="btn-header">Get Free Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <header class="header-main">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html">CleanMate Sydney</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#services">Services ▼</a>
+                        <div class="dropdown-content">
+                            <a href="../services/office-cleaning.html">Office Cleaning</a>
+                            <a href="../services/strata-cleaning.html">Strata Cleaning</a>
+                            <a href="../services/medical-cleaning.html">Medical Practice Cleaning</a>
+                            <a href="../services/retail-cleaning.html">Retail Store Cleaning</a>
+                            <a href="../services/gym-cleaning.html">Gym & Fitness Centre Cleaning</a>
+                            <a href="../services/pressure-washing.html">Pressure Washing</a>
+                            <a href="../services/carpet-cleaning.html">Carpet Steam Cleaning</a>
+                            <a href="../services/eol-cleaning.html">End of Lease Cleaning</a>
+                            <a href="../services/window-cleaning.html">Window Cleaning</a>
+                            <a href="../services/floor-care.html">Hard Floor Scrubbing & Buffing</a>
+                        </div>
+                    </li>
+                    <li><a href="../index.html#pricing">Pricing</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="#areas">Service Areas ▼</a>
+                        <div class="dropdown-content">
+                            <a href="../service-areas/sydney-cbd.html">Sydney CBD</a>
+                            <a href="../service-areas/surry-hills.html">Surry Hills</a>
+                            <a href="../service-areas/pyrmont.html">Pyrmont</a>
+                            <a href="../service-areas/darling-harbour.html">Darling Harbour</a>
+                            <a href="../service-areas/ultimo.html">Ultimo</a>
+                            <a href="../service-areas/haymarket.html">Haymarket</a>
+                            <a href="../service-areas/chatswood.html">Chatswood</a>
+                            <a href="../service-areas/north-sydney.html">North Sydney</a>
+                            <a href="../service-areas/mosman.html">Mosman</a>
+                            <a href="../service-areas/neutral-bay.html">Neutral Bay</a>
+                            <a href="../service-areas/bondi.html">Bondi</a>
+                            <a href="../service-areas/maroubra.html">Maroubra</a>
+                            <a href="../service-areas/coogee.html">Coogee</a>
+                            <a href="../service-areas/parramatta.html">Parramatta</a>
+                            <a href="../service-areas/ryde.html">Ryde</a>
+                            <a href="../service-areas/macquarie-park.html">Macquarie Park</a>
+                            <a href="../service-areas/epping.html">Epping</a>
+                            <a href="../service-areas/bankstown.html">Bankstown</a>
+                            <a href="../service-areas/hurstville.html">Hurstville</a>
+                            <a href="../service-areas/auburn.html">Auburn</a>
+                            <a href="../service-areas/lidcombe.html">Lidcombe</a>
+                            <a href="../service-areas/homebush.html">Homebush</a>
+                            <a href="../service-areas/five-dock.html">Five Dock</a>
+                            <a href="../service-areas/campsie.html">Campsie</a>
+                            <a href="../service-areas/punchbowl.html">Punchbowl</a>
+                        </div>
+                    </li>
+                    <li><a href="../index.html#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="about-hero-content">
+                <h1>About MetroShine</h1>
+                <p class="tagline">Your Trusted Partner in Commercial Cleaning Excellence</p>
+                <p>More Than Just Cleaning – We're Building Cleaner, Healthier Sydney Workplaces</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">2015</div>
+                    <div class="stat-label">Founded in Hornsby</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Certified Professionals</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10</div>
+                    <div class="stat-label">Years of Excellence</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Police Checked Staff</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="content-section">
+        <div class="container">
+            <h2>The MetroShine Story</h2>
+            <p class="section-intro">Born from Experience, Built on Excellence</p>
+            
+            <div class="story-content">
+                <p>When John founded MetroShine in 2015, he had a simple but powerful vision: to create a commercial cleaning company that businesses could genuinely trust. Not just with their keys and security codes, but with the health and wellbeing of their employees, the first impressions they make on clients, and the professional standards that define their brand.</p>
+
+                <p>Nearly a decade later, we're proud to say we've stayed true to that vision. From our home base in Hornsby, we've grown from a one-person operation to a dedicated team of 10-15 highly trained professionals, serving commercial clients across Sydney's North Shore and beyond. But we've never lost sight of what matters most: <strong>treating every client's space as if it were our own.</strong></p>
+
+                <div class="highlight-box">
+                    <h3>The Problem We Solve</h3>
+                    <p>Before MetroShine existed, John spent years working in facilities management, watching countless businesses struggle with unreliable cleaning contractors. Missed appointments. Inconsistent standards. Staff who didn't care. He saw firsthand how poor cleaning could impact everything from employee morale to customer perceptions to workplace safety.</p>
+                </div>
+
+                <p>That frustration became motivation. In 2015, armed with industry certifications, a commitment to excellence, and a determination to do things differently, John launched MetroShine. The goal wasn't to become the biggest cleaning company in Sydney – it was to become the <strong>most reliable, the most professional, and the most trusted.</strong></p>
+
+                <p>From day one, we've invested heavily in proper training, professional development, and building a team culture where quality isn't negotiable. Every team member holds a CPP30321 Certificate III in Cleaning Operations as a minimum standard. Our supervisors have advanced to CPP40421 Certificate IV in Cleaning Management. We regularly complete specialised training modules in everything from infection control protocols to environmentally sustainable cleaning practices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Makes Us Different -->
+    <section class="content-section">
+        <div class="container">
+            <h2>What Makes MetroShine Different?</h2>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>We're Properly Qualified</h3>
+                    <p>This isn't a side hustle or a casual job for us. Cleaning is our profession, and we treat it with the seriousness it deserves. Our certifications aren't just wall decorations – they represent hundreds of hours of training in proper techniques, safety protocols, chemical handling, and industry best practices.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h3>We Know the Northern Suburbs</h3>
+                    <p>Based in Hornsby, we understand the unique needs of businesses in Sydney's north. From the corporate offices along the Pacific Highway to the medical centres in Wahroonga, the retail spaces in Chatswood, and the strata complexes in Epping – we know these communities because we're part of them.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>We Hire People Who Care</h3>
+                    <p>Our team members don't just punch a clock. They take pride in their work because they know it matters. That office kitchen you walk into every morning? Someone on our team made sure it's spotless because they understand it sets the tone for your entire day.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>We're Accountable</h3>
+                    <p>When you call us, you speak with real people who know your account. When we commit to a schedule, we show up. When something isn't right, we fix it immediately. No excuses. No ghosting. Just honest, reliable service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Our Values Aren't Just Words on a Website</h2>
+            <p class="section-intro">These principles guide every decision we make and every service we deliver.</p>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>🛡️ Integrity Above All</h3>
+                    <p>We do what we say we'll do, when we say we'll do it. Your trust is sacred to us, and we protect it fiercely. No shortcuts, no compromises, no excuses.</p>
+                </div>
+
+                <div class="value-card">
+                    <h3>🙏 Respect in Every Action</h3>
+                    <p>Whether we're cleaning a CEO's office or an equipment storage room, every space matters. Every client matters. Every team member matters. We treat all with dignity and respect.</p>
+                </div>
+
+                <div class="value-card">
+                    <h3>⭐ Excellence Without Excuse</h3>
+                    <p>Good enough has never been good enough for us. We're constantly raising our own bar because your standards deserve nothing less. We pursue excellence in everything we do.</p>
+                </div>
+
+                <div class="value-card">
+                    <h3>🌱 Safety and Sustainability</h3>
+                    <p>We use environmentally responsible products that are safe for your staff while still delivering hospital-grade cleaning results. Our team follows strict safety protocols to protect themselves and your premises.</p>
+                </div>
+
+                <div class="value-card">
+                    <h3>🏘️ Community and Connection</h3>
+                    <p>We're not an anonymous national franchise. We're your neighbours. We shop at the same Westfield. Our kids go to the same schools. When we invest in local businesses and community initiatives, we're investing in our own backyard.</p>
+                </div>
+
+                <div class="value-card">
+                    <h3>🌟 Growth with Gratitude</h3>
+                    <p>Every client who chooses us is making an active decision to trust us. We never take that for granted. Our growth has been built on referrals and long-term relationships, not aggressive marketing or lowball quotes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Involvement -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Giving Back to the Community We Serve</h2>
+            <p class="section-intro">Success means nothing if we're not sharing it with the community that supports us.</p>
+            
+            <div class="story-content">
+                <p>Our team regularly participates in local clean-up initiatives across Sydney – from beach clean-ups at Bondi and Coogee to park restorations in Parramatta and nature reserve maintenance in the Hornsby area.</p>
+
+                <p>We also donate our professional cleaning services to community centres, local schools, and small charities that serve our neighbourhoods. These organisations do vital work on tight budgets, and ensuring they operate in safe, healthy, professionally cleaned environments is our small way of saying thank you.</p>
+            </div>
+
+            <div class="feature-grid" style="margin-top: 50px;">
+                <div class="feature-card">
+                    <div class="feature-icon">🏖️</div>
+                    <h3>Beach Clean-Ups</h3>
+                    <p>Regular participation in coastal clean-up programs at Bondi, Coogee, and surrounding beaches to protect our beautiful Sydney coastline.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌳</div>
+                    <h3>Park Restorations</h3>
+                    <p>Supporting local park maintenance and restoration projects in Parramatta, Hornsby, and throughout Sydney's Northern Suburbs.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🏫</div>
+                    <h3>Community Services</h3>
+                    <p>Donating professional cleaning services to local schools, community centres, and charities serving our neighborhoods.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Nature Reserve Care</h3>
+                    <p>Contributing to the maintenance and preservation of nature reserves in the Hornsby area and surrounding regions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications & Certifications -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Professional Qualifications & Certifications</h2>
+            <p class="section-intro">We invest in continuous professional development to maintain the highest industry standards.</p>
+            
+            <div class="qualifications-grid">
+                <div class="qual-badge">
+                    <div class="qual-icon">🎓</div>
+                    <h4>CPP30321 Certificate III</h4>
+                    <p>Cleaning Operations - All Team Members</p>
+                </div>
+
+                <div class="qual-badge">
+                    <div class="qual-icon">📜</div>
+                    <h4>CPP40421 Certificate IV</h4>
+                    <p>Cleaning Management - Supervisors</p>
+                </div>
+
+                <div class="qual-badge">
+                    <div class="qual-icon">🏥</div>
+                    <h4>Infection Control</h4>
+                    <p>Hospital-Grade Protocols Training</p>
+                </div>
+
+                <div class="qual-badge">
+                    <div class="qual-icon">🌍</div>
+                    <h4>Green Cleaning</h4>
+                    <p>Environmentally Sustainable Practices</p>
+                </div>
+
+                <div class="qual-badge">
+                    <div class="qual-icon">🛡️</div>
+                    <h4>Safety Certified</h4>
+                    <p>WHS Compliance & Chemical Handling</p>
+                </div>
+
+                <div class="qual-badge">
+                    <div class="qual-icon">🔐</div>
+                    <h4>Security Cleared</h4>
+                    <p>100% Police Checked Staff</p>
+                </div>
+
+                <div class="qual-badge">
+                    <div class="qual-icon">💼</div>
+                    <h4>Fully Insured</h4>
+                    <p>Public Liability & Workers Comp</p>
+                </div>
+
+                <div class="qual-badge">
+                    <div class="qual-icon">⭐</div>
+                    <h4>Industry Membership</h4>
+                    <p>Professional Association Members</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Why Choose MetroShine?</h2>
+            <p class="section-intro">In a crowded market full of cleaning companies making big promises, we understand you need reasons to trust us with your business. Here's what sets us apart:</p>
+            
+            <div class="check-list">
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Proper Professional Qualifications</strong>
+                        <span>Industry-certified team with ongoing training</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>100% Police-Checked Staff</strong>
+                        <span>Every team member is thoroughly screened</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Fully Insured</strong>
+                        <span>Comprehensive public liability and workers compensation</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Consistent Quality</strong>
+                        <span>Same dedicated teams, not random contractors</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Flexible Scheduling</strong>
+                        <span>We work around your business hours</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Transparent Pricing</strong>
+                        <span>No hidden fees or surprise charges</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Eco-Friendly Products</strong>
+                        <span>Safe for people and planet</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Local Knowledge</strong>
+                        <span>We understand Sydney's Northern Suburbs</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Direct Communication</strong>
+                        <span>Speak with John or our team directly</span>
+                    </div>
+                </div>
+
+                <div class="check-item">
+                    <div class="check-icon">✓</div>
+                    <div class="check-text">
+                        <strong>Proven Track Record</strong>
+                        <span>Nearly 10 years of five-star service</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <h2>Let's Talk About Your Cleaning Needs</h2>
+            <p>Whether you're a small office in Hornsby, a medical centre in Wahroonga, a retail space in Chatswood, or a strata complex in Epping, we'd love to show you the MetroShine difference.</p>
+            <p>We offer free, no-obligation site assessments where we listen to your specific needs, answer your questions honestly, and provide transparent pricing. No pressure. No games. Just professional advice and a detailed quote.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    📞 <a href="tel:1300638767">1300 METROSH (1300 638 767)</a>
+                </div>
+                <div class="contact-item">
+                    ✉️ <a href="mailto:john@metroshine.com.au">john@metroshine.com.au</a>
+                </div>
+            </div>
+            
+            <div class="cta-buttons">
+                <a href="tel:1300638767" class="btn btn-primary">Call John Today</a>
+                <a href="mailto:john@metroshine.com.au" class="btn btn-secondary">Email Us</a>
+            </div>
+
+            <p style="margin-top: 40px; font-size: 16px; opacity: 0.9;">📍 <strong>Servicing Hornsby and all Sydney Metro</strong></p>
+            <p style="font-style: italic; margin-top: 20px;">Because your business deserves a cleaning partner you can trust. Every single day.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>CleanMate Sydney</h4>
+                    <p>📍 Servicing All Sydney Metro</p>
+                    <p>📞 1300 253 266</p>
+                    <p>✉ quotes@cleanmatesydney.com.au</p>
+                    <p><strong>ABN:</strong> 12 345 678 901</p>
+                    <p><strong>Hours:</strong> 24/7 Emergency</p>
+                    <p>Office: Mon-Fri 7am-6pm</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <a href="../index.html#about">About Us</a>
+                    <a href="../index.html#services">Our Services</a>
+                    <a href="../index.html#areas">Service Areas</a>
+                    <a href="../index.html#pricing">Pricing</a>
+                    <a href="../index.html#reviews">Reviews</a>
+                    <a href="../index.html#contact">Contact</a>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <a href="../services/office-cleaning.html">Office Cleaning</a>
+                    <a href="../services/strata-cleaning.html">Strata Cleaning</a>
+                    <a href="../services/medical-cleaning.html">Medical Cleaning</a>
+                    <a href="../services/retail-cleaning.html">Retail Cleaning</a>
+                    <a href="../services/gym-cleaning.html">Gym Cleaning</a>
+                    <a href="../services/carpet-cleaning.html">Carpet Cleaning</a>
+                </div>
+                <div>
+                    <h4>Legal & Compliance</h4>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Insurance Certificate</a>
+                    <a href="#">WHS Policy</a>
+                    <a href="#">Environmental Policy</a>
+                    <a href="#">Quality Guarantee</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 CleanMate Sydney Commercial Services. All Rights Reserved. | Sydney's Most Trusted Commercial Cleaners</p>
+                <p style="margin-top: 10px; font-style: italic;">MetroShine – Professionally Certified. Locally Trusted. Genuinely Reliable.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

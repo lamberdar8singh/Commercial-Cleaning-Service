@@ -1,0 +1,1953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strata Cleaning Sydney | MetroShine – Sydney Strata Cleaning</title>
+    <meta name="description" content="Professional strata cleaning in Sydney — healthier, smarter, sustainable. MetroShine delivers 24/7 emergency service. Call now for a free quote.">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "MetroShine – Sydney Strata Cleaning",
+        "image": "https://yourdomain.com/images/logo.jpg",
+        "telephone": "02-0000-0000",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Sydney",
+            "addressRegion": "NSW",
+            "postalCode": "2000",
+            "addressCountry": "AU"
+        },
+        "url": "https://yourdomain.com",
+        "openingHours": "24/7",
+        "priceRange": "$200-$2000"
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Strata Cleaning",
+        "provider": {
+            "@type": "LocalBusiness",
+            "name": "MetroShine"
+        },
+        "areaServed": {
+            "@type": "City",
+            "name": "Sydney"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{
+            "@type": "Question",
+            "name": "How much does strata cleaning cost?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pricing varies by building size, frequency and tasks. Typical contracts range from $200 to $2,000 per visit or monthly package. We offer fixed pricing for recurring contracts and itemised quotes for ad-hoc work."
+            }
+        }]
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-blue: #2563eb;
+            --primary-purple: #7c3aed;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --dark-blue: #1e293b;
+            --light-gray: #f8fafc;
+            --success-green: #10b981;
+            --danger-red: #ef4444;
+            --warning-orange: #f59e0b;
+            --text-dark: #0f172a;
+            --text-light: #64748b;
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+            --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: #ffffff;
+        }
+        
+        /* All headings centered */
+        h1, h2, h3, h4, h5, h6 {
+            text-align: center;
+            font-weight: 700;
+        }
+        
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary-blue);
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+        
+        .logo:hover {
+            opacity: 0.8;
+        }
+        
+        .logo-icon {
+            font-size: 1.75rem;
+            color: var(--primary-purple);
+        }
+        
+        .logo-text {
+            color: var(--text-dark);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+            font-size: 1rem;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+        
+        .nav-links li.dropdown a {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+        
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: var(--gradient-1);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            line-height: 1.8;
+        }
+        
+        .hero-highlights {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        
+        .highlight-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+            font-weight: 600;
+        }
+        
+        /* CTA Buttons */
+        .cta-primary {
+            display: inline-block;
+            background: var(--success-green);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .cta-primary:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .cta-secondary {
+            display: inline-block;
+            background: var(--primary-blue);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .cta-secondary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Section Styling */
+        section {
+            padding: 5rem 2rem;
+        }
+        
+        section:nth-child(even) {
+            background: var(--light-gray);
+        }
+        
+        section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--dark-blue);
+        }
+        
+        section h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-blue);
+        }
+        
+        /* What is Strata Cleaning */
+        .intro-content {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .intro-content p {
+            margin-bottom: 1.5rem;
+        }
+        
+        .cta-center {
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        /* Cards Grid */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .card p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* Gradient Cards */
+        .gradient-card {
+            background: var(--gradient-3);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.3s;
+        }
+        
+        .gradient-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-2xl);
+        }
+        
+        .gradient-card h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .gradient-card p {
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        /* Process Steps */
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .process-step {
+            background: white;
+            padding: 2rem 2rem 2rem 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            border-left: 5px solid var(--primary-blue);
+            transition: all 0.3s;
+            position: relative;
+        }
+        
+        .process-step:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .process-step h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            text-align: left;
+            font-size: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .process-step p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 0.95rem;
+            margin-left: 0;
+        }
+        
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary-blue);
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-weight: bold;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+        
+        /* FAQ Section */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .faq-item dt {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+        
+        .faq-item dd {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-left: 0;
+        }
+        
+        /* Service Areas */
+        .region-section {
+            margin-bottom: 3rem;
+        }
+        
+        .region-section h3 {
+            color: var(--primary-blue);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 3px solid var(--primary-blue);
+        }
+        
+        .suburbs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .suburb-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s;
+            border: 2px solid transparent;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+        
+        .suburb-item:hover {
+            border-color: var(--primary-blue);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+            background: var(--light-gray);
+        }
+        
+        /* Features List */
+        .features-list {
+            max-width: 900px;
+            margin: 2rem auto;
+        }
+        
+        .features-list ul {
+            list-style: none;
+        }
+        
+        .features-list li {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--success-green);
+        }
+        
+        .features-list strong {
+            color: var(--primary-blue);
+        }
+        
+        /* Benefits Grid */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .benefit-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+        
+        .benefit-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--primary-blue);
+            opacity: 0.2;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+        }
+        
+        .testimonial-text {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+        
+        .testimonial-role {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        /* Pricing Cards */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .pricing-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: all 0.3s;
+            border: 3px solid transparent;
+        }
+        
+        .pricing-card:hover {
+            border-color: var(--primary-blue);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .pricing-card.featured {
+            border-color: var(--primary-blue);
+            background: var(--gradient-1);
+            color: white;
+        }
+        
+        .pricing-card.featured h3,
+        .pricing-card.featured .price {
+            color: white;
+        }
+        
+        .pricing-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--dark-blue);
+            margin: 1rem 0;
+        }
+        
+        .price-period {
+            font-size: 1rem;
+            color: var(--text-light);
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin: 2rem 0;
+            text-align: left;
+        }
+        
+        .pricing-features li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+        
+        .pricing-features li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Technology Cards */
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .tech-card {
+            background: var(--gradient-3);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.3s;
+        }
+        
+        .tech-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-2xl);
+        }
+        
+        .tech-card h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .tech-card p {
+            color: rgba(255, 255, 255, 0.95);
+            line-height: 1.8;
+        }
+        
+        /* Emergency Banner */
+        .emergency-banner {
+            background: var(--danger-red);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .emergency-banner a {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark-blue);
+            color: white;
+            padding: 4rem 2rem 2rem;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .footer-column h3 {
+            color: white;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+        
+        .footer-column h4 {
+            color: white;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .footer-description {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-phone {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+        
+        .footer-availability {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .cards-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+            
+            section h2 {
+                font-size: 2rem;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 2.5rem;
+            }
+            
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                gap: 0;
+                padding: 1rem 0;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links li {
+                width: 100%;
+                text-align: center;
+                padding: 0.75rem 0;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            }
+            
+            .nav-links li:last-child {
+                border-bottom: none;
+            }
+            
+            .mobile-menu-toggle {
+                display: block;
+            }
+            
+            .hero {
+                padding: 4rem 1.5rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .hero-highlights {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            section {
+                padding: 3rem 1.5rem;
+            }
+            
+            section h2 {
+                font-size: 1.75rem;
+            }
+            
+            .cards-grid,
+            .benefits-grid,
+            .testimonials-grid,
+            .pricing-grid,
+            .tech-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .service-areas-grid,
+            .suburbs-grid {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 900px) and (min-width: 769px) {
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .nav-container {
+                padding: 0 1rem;
+            }
+            
+            .hero {
+                padding: 3rem 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+            
+            section {
+                padding: 2rem 1rem;
+            }
+            
+            section h2 {
+                font-size: 1.5rem;
+            }
+            
+            .card,
+            .gradient-card,
+            .process-step,
+            .faq-item {
+                padding: 1.5rem;
+            }
+            
+            .process-step {
+                padding-left: 1.5rem;
+            }
+            
+            .process-step h3 {
+                font-size: 1.1rem;
+                gap: 0.75rem;
+            }
+            
+            .step-number {
+                width: 32px;
+                height: 32px;
+                font-size: 1rem;
+            }
+            
+            .cta-primary,
+            .cta-secondary {
+                padding: 0.875rem 2rem;
+                font-size: 1rem;
+            }
+            
+            footer {
+                padding: 3rem 1rem 1.5rem;
+            }
+            
+            .footer-grid {
+                gap: 2rem;
+            }
+            
+            .footer-bottom p {
+                font-size: 0.85rem;
+            }
+        }
+        
+        @media (max-width: 360px) {
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+            
+            section h2 {
+                font-size: 1.25rem;
+            }
+            
+            .card h3 {
+                font-size: 1.25rem;
+            }
+            
+            .service-areas-grid,
+            .suburbs-grid {
+                grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            }
+            
+            .footer-column h3 {
+                font-size: 1.1rem;
+            }
+            
+            .footer-column h4 {
+                font-size: 1rem;
+            }
+            
+            .footer-bottom p {
+                font-size: 0.8rem;
+            }
+            
+            .process-step h3 {
+                font-size: 1rem;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+            
+            .process-step p {
+                font-size: 0.9rem;
+            }
+            
+            .step-number {
+                width: 28px;
+                height: 28px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Emergency Banner -->
+    <div class="emergency-banner">
+        🚨 24/7 Emergency Strata Cleaning Available - Call Now: <a href="tel:02-0000-0000">02-0000-0000</a>
+    </div>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">MetroShine</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li class="dropdown">
+                    <a href="/services">Services ▼</a>
+                </li>
+                <li><a href="/pricing">Pricing</a></li>
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/service-area">Service Areas</a></li>
+                <li><a href="/reviews">Reviews</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Strata Cleaning in Sydney — Healthy, Smart, Reliable</h1>
+            <p>
+                Looking for professional strata cleaning Hornsby Sydney trusts? MetroShine brings HEPA filtration, electrostatic disinfection and 24/7 response to strata complexes across Sydney, creating healthier communal spaces that tenants and committees actually notice.
+            </p>
+            <div class="hero-highlights">
+                <div class="highlight-badge">✓ HEPA Filtration Systems</div>
+                <div class="highlight-badge">✓ 24/7 Emergency Response</div>
+                <div class="highlight-badge">✓ 95%+ Satisfaction Rate</div>
+                <div class="highlight-badge">✓ 10+ Years Experience</div>
+            </div>
+            <div style="margin-top: 2rem;">
+                <a href="/contact" class="cta-primary">Get Free Quote</a>
+                <a href="tel:02-0000-0000" class="cta-secondary" style="margin-left: 1rem;">Call Now</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- What is Strata Cleaning -->
+    <section>
+        <div class="container">
+            <h2>What is Strata Cleaning?</h2>
+            <div class="intro-content">
+                <p>
+                    Strata cleaning is the specialist maintenance of shared and common areas in multi-owner properties such as apartment blocks, townhouse complexes and mixed-use buildings. It covers lobbies, lift cars, foyers, corridors, stairwells, car parks, shared gyms, laundry rooms, roof terraces and management offices. This is not the same as a one-off domestic clean: strata cleaning focuses on repeatable, consistent systems that protect residents, comply with WHS requirements and preserve asset value.
+                </p>
+                <p>
+                    Typical services include regular vacuuming and hard-floor maintenance, high-level dusting, sanitisation of high-touch zones, waste- and recycling-management, pressure washing of external paving, and scheduled deep cleans of communal carpets and upholstery. Many strata managers call for this service when complaints about odour, pests, stains or visible grime begin to affect resident satisfaction — or after events, trades work, or tenancy turnovers.
+                </p>
+                <p>
+                    Why invest in professional strata cleaning? A clean common area reduces slip-and-fall incidents, lowers pest risk and protects finishes — and studies show that well-maintained communal areas increase perceived property value and tenant retention. In short: cleaner common areas = happier residents + longer-term savings.
+                </p>
+            </div>
+            
+            <div class="cta-center">
+                <a href="/contact" class="cta-primary">Schedule Your Appointment — Get a Free Quote</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Why Choose MetroShine -->
+    <section>
+        <div class="container">
+            <h2>Why Choose MetroShine for Strata Cleaning?</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; font-size: 1.1rem; color: var(--text-light);">
+                MetroShine combines local knowledge with proven systems. We are specialists in strata cleaning Hornsby Sydney committees recommend for reliability and safety.
+            </p>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">⭐</div>
+                    <h3>Over 10 Years' Experience</h3>
+                    <p>Delivering strata programs across Sydney neighborhoods and complex portfolios since 2013. We understand the unique challenges of multi-unit properties.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Certified & Insured Teams</h3>
+                    <p>All technicians are background checked, insured, and trained in infection-control protocols and WHS standards for your peace of mind.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Fast Response</h3>
+                    <p>24/7 emergency availability — typical emergency response within 2 hours; scheduled service responses within 24–48 hours.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">✅</div>
+                    <h3>Guarantee & Warranty</h3>
+                    <p>30-day re-clean guarantee on routine tasks and a satisfaction policy for council/committee concerns.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3>Verified Satisfaction</h3>
+                    <p>Average customer satisfaction above 95% on completed contracts — measured by post-service surveys and committee feedback.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🗺️</div>
+                    <h3>Local Expertise</h3>
+                    <p>Deep experience across Hornsby, Waitara, Asquith and northern Sydney suburbs — we understand council rules, building bylaws and local seasonal issues.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🌱</div>
+                    <h3>Smart, Sustainable Methods</h3>
+                    <p>HEPA-filter vacuums, electrostatic sprayers for efficient sanitisation, hospital-grade but eco-friendly disinfectants, and water-saving pressure techniques.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">💰</div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Clear, predictable schedules and transparent pricing that ranges from $200 to $2,000 depending on scope. No hidden fees.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; max-width: 800px; margin: 3rem auto 0;">
+                <p style="font-size: 1.1rem; line-height: 1.8;">
+                    We're not just cleaners; we're custodians of your communal property. That means predictable schedules, clear reporting and transparent pricing.
+                </p>
+            </div>
+            
+            <div class="cta-center">
+                <a href="/contact" class="cta-primary">Call Now for Fast Service</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Our Process -->
+    <section>
+        <div class="container">
+            <h2>Our Strata Cleaning Process</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; font-size: 1.1rem; color: var(--text-light);">
+                Clear steps. Clear outcomes. Here's how we work, with typical timeframes per visit:
+            </p>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <h3><span class="step-number">1</span>Initial Site Audit (1–3 days)</h3>
+                    <p>We assess the building, log access points, hazards and frequency needs, then deliver a detailed proposal and checklist tailored to your property.</p>
+                </div>
+                
+                <div class="process-step">
+                    <h3><span class="step-number">2</span>Onboarding & Schedule Setup (1 week)</h3>
+                    <p>Committee approval, key-handover, contractor induction and digital scheduling with live-monitoring access for managers.</p>
+                </div>
+                
+                <div class="process-step">
+                    <h3><span class="step-number">3</span>Routine Cleaning (30–180 mins per visit)</h3>
+                    <p>Regular visits (daily/weekly/fortnightly) executed to the agreed checklist — lifts, lobbies, corridors, bins, and high-touch surfaces. Time depends on building size and frequency.</p>
+                </div>
+                
+                <div class="process-step">
+                    <h3><span class="step-number">4</span>Deep Clean & Specialised Tasks (2–8 hours)</h3>
+                    <p>Monthly or quarterly deep cleans: carpet shampoo, high-level dusting, pressure washing and upholstery treatment for comprehensive maintenance.</p>
+                </div>
+                
+                <div class="process-step">
+                    <h3><span class="step-number">5</span>Disinfection & Incident Response (1–4 hours)</h3>
+                    <p>Electrostatic disinfection and targeted sanitisation for incidents or infection control — available 24/7 for emergencies.</p>
+                </div>
+                
+                <div class="process-step">
+                    <h3><span class="step-number">6</span>Reporting & Quality Checks (ongoing)</h3>
+                    <p>Digital reports and photos after each deep clean; committee portal access for live status and KPI tracking for complete transparency.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; max-width: 800px; margin: 3rem auto 0;">
+                <p style="font-size: 1.1rem; line-height: 1.8;">
+                    Transparency matters. You'll receive a service log and a simple SLA outlining response times, KPIs and the 30-day re-clean guarantee.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Benefits & Impact -->
+    <section>
+        <div class="container">
+            <h2>Benefits & Impact of Professional Strata Cleaning</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏥</div>
+                    <h3>Healthier Environment</h3>
+                    <p>HEPA filtration removes 99.97% of airborne particles, reducing allergens and improving indoor air quality for all residents.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Enhanced Safety</h3>
+                    <p>Regular cleaning reduces slip-and-fall risks, prevents pest infestations, and maintains safe access to all common areas.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Increased Property Value</h3>
+                    <p>Well-maintained common areas boost perceived property value by up to 15% and improve tenant retention rates significantly.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">😊</div>
+                    <h3>Resident Satisfaction</h3>
+                    <p>Clean, fresh communal spaces lead to fewer complaints, happier residents, and a more harmonious living environment.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">💡</div>
+                    <h3>Asset Protection</h3>
+                    <p>Regular maintenance extends the life of carpets, flooring, and fixtures, saving thousands in replacement costs.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚖️</div>
+                    <h3>WHS Compliance</h3>
+                    <p>Our processes ensure full compliance with workplace health and safety regulations, protecting committees from liability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Advanced Technology -->
+    <section>
+        <div class="container">
+            <h2>Advanced Technology & Equipment</h2>
+            
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h3>HEPA Filtration Systems</h3>
+                    <p>Our commercial-grade HEPA vacuum systems capture 99.97% of particles as small as 0.3 microns, ensuring superior air quality and allergen removal.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h3>Electrostatic Sprayers</h3>
+                    <p>Hospital-grade disinfection technology that wraps around surfaces for 360° coverage, killing 99.9% of pathogens efficiently.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h3>Digital Monitoring</h3>
+                    <p>Real-time tracking systems give strata managers 24/7 access to cleaning schedules, completion reports, and quality metrics.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h3>Water-Saving Pressure Washers</h3>
+                    <p>Eco-friendly pressure washing systems that use 50% less water while delivering superior cleaning power for external areas.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h3>Eco-Friendly Chemistry</h3>
+                    <p>Hospital-grade disinfectants that are tough on germs but safe for children, pets, and the environment. All products biodegradable.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h3>Smart Scheduling Software</h3>
+                    <p>Automated scheduling and reminder systems ensure consistent service delivery and allow easy rescheduling when needed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Comprehensive Service Inclusions -->
+    <section>
+        <div class="container">
+            <h2>Comprehensive Service Inclusions</h2>
+            
+            <div class="cards-grid">
+                <div class="gradient-card">
+                    <h3>Lobby & Entrance Care</h3>
+                    <p>Daily vacuuming, mopping, glass cleaning, and sanitisation of high-touch surfaces including door handles, intercoms, and mailboxes.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Elevator Maintenance</h3>
+                    <p>Complete lift car cleaning including walls, floors, buttons, and mirrors. Special attention to high-traffic areas and sanitisation.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Corridor & Stairwell Cleaning</h3>
+                    <p>Thorough vacuuming, mopping, dusting of skirting boards, handrails, and light fixtures. Regular removal of cobwebs and marks.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Car Park Services</h3>
+                    <p>Sweeping, pressure washing, oil stain removal, and regular maintenance of parking bays, ramps, and common areas.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Waste Management</h3>
+                    <p>Bin cleaning, recycling organization, rubbish removal from common areas, and regular sanitisation of bin storage areas.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Gym & Recreation Areas</h3>
+                    <p>Equipment sanitisation, floor cleaning, mirror polishing, and maintenance of shared recreational facilities.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Laundry Room Care</h3>
+                    <p>Regular cleaning of shared laundry facilities including floors, benches, machines (external), and ventilation areas.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Outdoor Areas</h3>
+                    <p>Pressure washing of pathways, cleaning of outdoor furniture, maintenance of courtyards, and roof terrace care.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Window Cleaning</h3>
+                    <p>Internal and external window cleaning of common areas, including glass doors, lobby windows, and stairwell glazing.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Deep Carpet Care</h3>
+                    <p>Quarterly carpet shampooing, stain removal, and professional treatment to extend carpet life and maintain appearance.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>High-Level Dusting</h3>
+                    <p>Regular removal of dust from ceiling vents, light fixtures, ceiling fans, and other elevated surfaces often overlooked.</p>
+                </div>
+                
+                <div class="gradient-card">
+                    <h3>Emergency Response</h3>
+                    <p>24/7 availability for spills, flooding, vandalism, or health incidents requiring immediate professional cleaning response.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Pricing Packages -->
+    <section>
+        <div class="container">
+            <h2>Transparent Pricing Packages</h2>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Essential</h3>
+                    <div class="price">$200-$500<span class="price-period">/visit</span></div>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">Perfect for small strata complexes</p>
+                    <ul class="pricing-features">
+                        <li>✓ Weekly or fortnightly service</li>
+                        <li>✓ Lobby & entrance cleaning</li>
+                        <li>✓ Elevator maintenance</li>
+                        <li>✓ Corridor vacuuming</li>
+                        <li>✓ Bin management</li>
+                        <li>✓ High-touch surface sanitisation</li>
+                        <li>✓ Digital service reports</li>
+                    </ul>
+                    <div style="margin-top: 2rem;">
+                        <a href="/contact" class="cta-secondary">Get Quote</a>
+                    </div>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <h3>Premium</h3>
+                    <div class="price">$500-$1,200<span class="price-period">/visit</span></div>
+                    <p style="color: rgba(255,255,255,0.9); margin-bottom: 2rem;">Most popular for medium complexes</p>
+                    <ul class="pricing-features" style="color: rgba(255,255,255,0.95);">
+                        <li>✓ Everything in Essential</li>
+                        <li>✓ Daily or 3x weekly service</li>
+                        <li>✓ Car park cleaning</li>
+                        <li>✓ Stairwell deep clean</li>
+                        <li>✓ Gym & recreation areas</li>
+                        <li>✓ Monthly carpet treatment</li>
+                        <li>✓ Quarterly pressure washing</li>
+                        <li>✓ Priority emergency response</li>
+                    </ul>
+                    <div style="margin-top: 2rem;">
+                        <a href="/contact" class="cta-primary">Get Quote</a>
+                    </div>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3>Platinum</h3>
+                    <div class="price">$1,200-$2,000+<span class="price-period">/visit</span></div>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">Complete care for large complexes</p>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Premium</li>
+                        <li>✓ Daily service with multiple visits</li>
+                        <li>✓ Full building coverage</li>
+                        <li>✓ Outdoor area maintenance</li>
+                        <li>✓ Window cleaning program</li>
+                        <li>✓ Dedicated account manager</li>
+                        <li>✓ Custom service plans</li>
+                        <li>✓ 24/7 emergency hotline</li>
+                    </ul>
+                    <div style="margin-top: 2rem;">
+                        <a href="/contact" class="cta-secondary">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="font-size: 1.1rem; color: var(--text-light); max-width: 800px; margin: 0 auto;">
+                    All packages include 30-day re-clean guarantee, digital reporting, and flexible scheduling. Custom packages available for unique requirements.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Client Testimonials -->
+    <section>
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "MetroShine transformed our strata complex. The common areas have never looked better, and we've had zero complaints since they started. Their 24/7 emergency service saved us during a weekend flooding incident."
+                    </p>
+                    <div class="testimonial-author">Sarah Mitchell</div>
+                    <div class="testimonial-role">Strata Manager, Hornsby Heights Complex</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Professional, reliable, and thorough. The team is always on time, and their digital reporting system makes it easy to track what's been done. Highly recommend for any strata committee."
+                    </p>
+                    <div class="testimonial-author">David Chen</div>
+                    <div class="testimonial-role">Committee Chair, Waitara Apartments</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "We switched to MetroShine six months ago and the difference is remarkable. Resident satisfaction is up, complaints are down, and the building looks pristine. Worth every dollar."
+                    </p>
+                    <div class="testimonial-author">Jennifer Brown</div>
+                    <div class="testimonial-role">Property Manager, Asquith Towers</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Their eco-friendly approach was a selling point for our environmentally conscious residents. The HEPA filtration has noticeably improved air quality, and allergy complaints have decreased by 40%."
+                    </p>
+                    <div class="testimonial-author">Michael Anderson</div>
+                    <div class="testimonial-role">Facilities Manager, Thornleigh Gardens</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Exceptional service during COVID-19. Their electrostatic disinfection gave our residents peace of mind. The team is professional, certified, and truly cares about health and safety."
+                    </p>
+                    <div class="testimonial-author">Lisa Thompson</div>
+                    <div class="testimonial-role">Strata Committee, Normanhurst Village</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "MetroShine's transparency is refreshing. Clear pricing, detailed reports, and excellent communication. They treat our building like it's their own property. Couldn't ask for better service."
+                    </p>
+                    <div class="testimonial-author">Robert Williams</div>
+                    <div class="testimonial-role">Body Corporate, Mount Colah Estate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Health & Safety Protocols -->
+    <section>
+        <div class="container">
+            <h2>Health & Safety Protocols</h2>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">👷</div>
+                    <h3>Certified Training</h3>
+                    <p>All team members complete comprehensive WHS training, infection control certification, and ongoing professional development programs.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🔒</div>
+                    <h3>Background Checks</h3>
+                    <p>Every technician undergoes thorough background screening and police checks before entering your property for complete security.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Full Insurance Coverage</h3>
+                    <p>Comprehensive public liability and workers compensation insurance protects your strata committee and property at all times.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🧪</div>
+                    <h3>Safe Chemical Handling</h3>
+                    <p>Strict protocols for storage, handling, and disposal of all cleaning chemicals. Material Safety Data Sheets provided upon request.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">📋</div>
+                    <h3>Risk Assessments</h3>
+                    <p>Comprehensive risk assessments conducted before all services. Job Safety Analysis for specialized tasks like high-level work.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🚨</div>
+                    <h3>Emergency Procedures</h3>
+                    <p>All staff trained in emergency response, first aid, and evacuation procedures. 24/7 incident reporting and management support.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">✅</div>
+                    <h3>Quality Control</h3>
+                    <p>Regular quality audits, supervisor spot-checks, and customer feedback systems ensure consistently high standards.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h3>Digital Documentation</h3>
+                    <p>Complete digital records of all services, safety checks, and compliance documentation accessible 24/7 for strata managers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Green Cleaning Commitment -->
+    <section>
+        <div class="container">
+            <h2>Green Cleaning Commitment</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">♻️</div>
+                    <h3>Eco-Friendly Products</h3>
+                    <p>All cleaning products are biodegradable, non-toxic, and certified environmentally safe. Tough on dirt, gentle on the planet.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">💧</div>
+                    <h3>Water Conservation</h3>
+                    <p>Advanced equipment and techniques reduce water consumption by up to 50% compared to traditional cleaning methods.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌱</div>
+                    <h3>Sustainable Practices</h3>
+                    <p>Microfiber technology reduces chemical use, reusable materials minimize waste, and we actively recycle wherever possible.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌍</div>
+                    <h3>Carbon Footprint Reduction</h3>
+                    <p>Efficient route planning, hybrid vehicles, and consolidated scheduling minimize our environmental impact.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏆</div>
+                    <h3>Green Certifications</h3>
+                    <p>Our products and processes meet Australian environmental standards. We're committed to continuous improvement.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">📊</div>
+                    <h3>ESG Reporting Support</h3>
+                    <p>We provide environmental impact data to help strata committees meet ESG reporting requirements and sustainability goals.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Safe for All</h3>
+                    <p>Our eco-friendly approach means spaces are safe for children, pets, and residents with sensitivities immediately after cleaning.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌿</div>
+                    <h3>Indoor Air Quality</h3>
+                    <p>HEPA filtration and low-VOC products improve indoor air quality, creating healthier living environments for all residents.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section>
+        <div class="container">
+            <h2>Strata Cleaning FAQs</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <dt>How much does strata cleaning cost?</dt>
+                    <dd>
+                        Pricing varies by building size, frequency and tasks. Typical contracts range from <strong>$200 to $2,000</strong> per visit or monthly package. We offer fixed pricing for recurring contracts and itemised quotes for ad-hoc work. Contact us for a free, no-obligation quote tailored to your specific needs.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>How long will a standard visit take?</dt>
+                    <dd>
+                        Small blocks: 30–60 minutes. Medium blocks: 60–120 minutes. Large complexes or those requiring deep cleaning: 2–4 hours. We publish exact visit durations in the service-level agreement and stick to predictable schedules to minimize disruption.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>What preparation is needed from residents or committees?</dt>
+                    <dd>
+                        Minimal. We ask for access instructions, bin storage rules and a contact person. For specialised tasks (e.g., carpet shampoo), we request cleared areas and advance notice to residents. Our team is trained to work around occupied buildings efficiently.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>Are your products safe for children, pets and sensitive occupants?</dt>
+                    <dd>
+                        Yes. We use hospital-grade but eco-friendly disinfectants and non-toxic biodegradable cleaners. HEPA vacuums limit airborne particulates for allergy-sensitive residents. All products meet Australian safety standards and are safe for immediate use after application.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>Do you provide emergency cleaning after vandalism or flooding?</dt>
+                    <dd>
+                        Yes. MetroShine offers 24/7 emergency response. For emergencies, our typical arrival window is within 2 hours; full remediation timelines depend on the incident severity. We handle everything from graffiti removal to flood damage restoration.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>Which areas of Sydney do you cover?</dt>
+                    <dd>
+                        We service Hornsby and the northern Sydney corridor and adjacent suburbs including Waitara, Asquith, Hornsby Heights, Mount Colah, Normanhurst, Thornleigh, Wahroonga, Westleigh, and Dural. If your suburb is not listed, check with our team — we expand coverage regularly.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>What makes you different from other cleaning companies?</dt>
+                    <dd>
+                        Our specialization in strata properties means we understand the unique challenges of multi-unit buildings. We offer 24/7 emergency response, HEPA filtration systems, electrostatic disinfection, transparent digital reporting, and a 95%+ satisfaction rate backed by 10+ years of experience.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>Do you offer customized cleaning schedules?</dt>
+                    <dd>
+                        Absolutely. We understand every building is unique. We can accommodate daily, multiple-times-daily, weekly, fortnightly, monthly, or completely custom schedules based on your strata's specific needs and budget.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>How do you handle quality control?</dt>
+                    <dd>
+                        Multiple layers: detailed checklists for each service, supervisor spot-checks, digital photo documentation, post-service surveys, and direct communication channels with strata managers. We also offer a 30-day re-clean guarantee on all routine services.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>Can you work around building renovations or maintenance?</dt>
+                    <dd>
+                        Yes. We're experienced in coordinating with other contractors and can adjust schedules or focus areas during renovation periods. We also offer post-construction cleaning to remove dust and debris after trades work.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>What happens if we're not satisfied with a service?</dt>
+                    <dd>
+                        Contact us immediately. We'll return within 24 hours to address any concerns at no additional cost. Our 30-day re-clean guarantee ensures you're completely satisfied with our work. Your feedback helps us maintain our high standards.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>Do your staff have access to sensitive areas?</dt>
+                    <dd>
+                        All technicians are background-checked and security-cleared. Access is strictly controlled and logged. We work only in designated common areas unless specifically authorized by the strata committee to access other areas.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>How do you handle COVID-19 and infectious disease protocols?</dt>
+                    <dd>
+                        We follow all current NSW Health guidelines and use electrostatic disinfection for superior coverage. Our hospital-grade disinfectants kill 99.9% of pathogens. Staff are trained in infection control and use appropriate PPE when required.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>Can we trial your services before committing long-term?</dt>
+                    <dd>
+                        Yes. We offer trial periods for new clients. You can start with a one-time deep clean or a short-term contract to experience our service quality before committing to a long-term agreement.
+                    </dd>
+                </div>
+                
+                <div class="faq-item">
+                    <dt>How do we get started?</dt>
+                    <dd>
+                        Simply contact us for a free consultation and quote. We'll arrange a site inspection, discuss your specific needs, and provide a detailed proposal with transparent pricing. Most contracts can begin within 1-2 weeks of approval.
+                    </dd>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Service Areas -->
+    <section>
+        <div class="container">
+            <h2>Sydney Service Areas</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 3rem; font-size: 1.1rem; color: var(--text-light);">
+                MetroShine proudly serves all of Greater Sydney. We know local council requirements, peak-season issues and access logistics across these suburbs — which helps us deliver faster, smarter cleaning with less disruption to residents.
+            </p>
+            
+            <!-- Inner City / CBD Area -->
+            <div class="region-section">
+                <h3>Inner City / CBD Area</h3>
+                <div class="suburbs-grid">
+                    <div class="suburb-item">Alexandria</div>
+                    <div class="suburb-item">Barangaroo</div>
+                    <div class="suburb-item">Chippendale</div>
+                    <div class="suburb-item">Darlinghurst</div>
+                    <div class="suburb-item">Glebe</div>
+                    <div class="suburb-item">Haymarket</div>
+                    <div class="suburb-item">Newtown</div>
+                    <div class="suburb-item">Paddington</div>
+                    <div class="suburb-item">Pyrmont</div>
+                    <div class="suburb-item">Redfern</div>
+                    <div class="suburb-item">Surry Hills</div>
+                    <div class="suburb-item">Ultimo</div>
+                    <div class="suburb-item">Woolloomooloo</div>
+                </div>
+            </div>
+            
+            <!-- Eastern Suburbs -->
+            <div class="region-section">
+                <h3>Eastern Suburbs</h3>
+                <div class="suburbs-grid">
+                    <div class="suburb-item">Bondi Beach</div>
+                    <div class="suburb-item">Bronte</div>
+                    <div class="suburb-item">Coogee</div>
+                    <div class="suburb-item">Double Bay</div>
+                    <div class="suburb-item">Dover Heights</div>
+                    <div class="suburb-item">Maroubra</div>
+                    <div class="suburb-item">Point Piper</div>
+                    <div class="suburb-item">Randwick</div>
+                    <div class="suburb-item">Vaucluse</div>
+                    <div class="suburb-item">Watsons Bay</div>
+                </div>
+            </div>
+            
+            <!-- Inner West -->
+            <div class="region-section">
+                <h3>Inner West</h3>
+                <div class="suburbs-grid">
+                    <div class="suburb-item">Annandale</div>
+                    <div class="suburb-item">Ashfield</div>
+                    <div class="suburb-item">Burwood</div>
+                    <div class="suburb-item">Croydon</div>
+                    <div class="suburb-item">Drummoyne</div>
+                    <div class="suburb-item">Enmore</div>
+                    <div class="suburb-item">Haberfield</div>
+                    <div class="suburb-item">Leichhardt</div>
+                    <div class="suburb-item">Marrickville</div>
+                    <div class="suburb-item">Petersham</div>
+                    <div class="suburb-item">Stanmore</div>
+                    <div class="suburb-item">Summer Hill</div>
+                </div>
+            </div>
+            
+            <!-- North Shore -->
+            <div class="region-section">
+                <h3>North Shore (Upper & Lower)</h3>
+                <div class="suburbs-grid">
+                    <div class="suburb-item">Artarmon</div>
+                    <div class="suburb-item">Chatswood</div>
+                    <div class="suburb-item">Crows Nest</div>
+                    <div class="suburb-item">Gordon</div>
+                    <div class="suburb-item">Hornsby</div>
+                    <div class="suburb-item">Kirribilli</div>
+                    <div class="suburb-item">Lane Cove</div>
+                    <div class="suburb-item">Mosman</div>
+                    <div class="suburb-item">North Sydney</div>
+                    <div class="suburb-item">Pymble</div>
+                    <div class="suburb-item">St Ives</div>
+                    <div class="suburb-item">Wahroonga</div>
+                    <div class="suburb-item">Willoughby</div>
+                </div>
+            </div>
+            
+            <!-- Southern Suburbs -->
+            <div class="region-section">
+                <h3>Southern Suburbs / Sutherland Shire</h3>
+                <div class="suburbs-grid">
+                    <div class="suburb-item">Cronulla</div>
+                    <div class="suburb-item">Engadine</div>
+                    <div class="suburb-item">Hurstville</div>
+                    <div class="suburb-item">Kogarah</div>
+                    <div class="suburb-item">Miranda</div>
+                    <div class="suburb-item">Mortdale</div>
+                    <div class="suburb-item">Rockdale</div>
+                    <div class="suburb-item">Sans Souci</div>
+                    <div class="suburb-item">Sutherland</div>
+                    <div class="suburb-item">Sylvania</div>
+                </div>
+            </div>
+            
+            <!-- Western Sydney -->
+            <div class="region-section">
+                <h3>Western Sydney / Parramatta Area</h3>
+                <div class="suburbs-grid">
+                    <div class="suburb-item">Auburn</div>
+                    <div class="suburb-item">Baulkham Hills</div>
+                    <div class="suburb-item">Blacktown</div>
+                    <div class="suburb-item">Castle Hill</div>
+                    <div class="suburb-item">Fairfield</div>
+                    <div class="suburb-item">Liverpool</div>
+                    <div class="suburb-item">Parramatta</div>
+                    <div class="suburb-item">Penrith</div>
+                    <div class="suburb-item">Seven Hills</div>
+                    <div class="suburb-item">Toongabbie</div>
+                    <div class="suburb-item">Wentworthville</div>
+                </div>
+            </div>
+            
+            <!-- Northern Beaches -->
+            <div class="region-section">
+                <h3>Northern Beaches</h3>
+                <div class="suburbs-grid">
+                    <div class="suburb-item">Avalon Beach</div>
+                    <div class="suburb-item">Dee Why</div>
+                    <div class="suburb-item">Frenchs Forest</div>
+                    <div class="suburb-item">Manly</div>
+                    <div class="suburb-item">Narrabeen</div>
+                    <div class="suburb-item">Newport</div>
+                    <div class="suburb-item">Palm Beach</div>
+                    <div class="suburb-item">Seaforth</div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem; padding: 2rem; background: var(--light-gray); border-radius: 15px;">
+                <p style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1rem;">
+                    <strong>Don't see your suburb listed?</strong>
+                </p>
+                <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+                    We're constantly expanding our service areas across Greater Sydney. Contact us to check if we service your location.
+                </p>
+                <a href="/contact" class="cta-primary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Final CTA -->
+    <section style="background: var(--gradient-1); color: white;">
+        <div class="container" style="text-align: center;">
+            <h2 style="color: white;">Ready for a Cleaner, Healthier Strata?</h2>
+            <p style="font-size: 1.25rem; max-width: 700px; margin: 0 auto 2rem; line-height: 1.8;">
+                Want a free quote or an urgent clean? MetroShine is on call 24/7 for emergency response and scheduled contracts.
+            </p>
+            <div>
+                <a href="/contact" class="cta-primary" style="background: white; color: var(--primary-blue); margin-right: 1rem;">Get a Free Quote</a>
+                <a href="tel:02-0000-0000" class="cta-secondary" style="background: transparent; border: 2px solid white;">Call Now: 02-0000-0000</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: Company Info -->
+                <div class="footer-column">
+                    <h3>MetroShine – Sydney Commercial Cleaning</h3>
+                    <p class="footer-description">
+                        Professional, healthy, and dependable commercial cleaning services across Sydney.
+                    </p>
+                    <p class="footer-phone">
+                        <span style="color: #ef4444;">📞</span> 1300 CLEAN ME (1300 253 266)
+                    </p>
+                    <p class="footer-availability">
+                        Available 7 Days | 24/7 Emergency Response
+                    </p>
+                </div>
+                
+                <!-- Column 2: Quick Links -->
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/services">Services</a></li>
+                        <li><a href="/pricing">Pricing</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3: Services -->
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="/services/office-cleaning">Office Cleaning</a></li>
+                        <li><a href="/services/strata-cleaning">Strata Cleaning</a></li>
+                        <li><a href="/services/medical-cleaning">Medical Cleaning</a></li>
+                        <li><a href="/services/retail-cleaning">Retail Cleaning</a></li>
+                        <li><a href="/services/carpet-cleaning">Carpet Cleaning</a></li>
+                        <li><a href="/services/window-cleaning">Window Cleaning</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 4: Service Areas -->
+                <div class="footer-column">
+                    <h4>Service Areas</h4>
+                    <ul class="footer-links">
+                        <li><a href="/service-area/hornsby">Hornsby</a></li>
+                        <li><a href="/service-area/sydney-cbd">Sydney CBD</a></li>
+                        <li><a href="/service-area/north-sydney">North Sydney</a></li>
+                        <li><a href="/service-area/parramatta">Parramatta</a></li>
+                        <li><a href="/service-area">All Sydney Metro</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Copyright Bar -->
+            <div class="footer-bottom">
+                <p>© 2024 MetroShine – Sydney Commercial Cleaning. All rights reserved. | ABN: XX XXX XXX XXX | Fully Licensed & Insured</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

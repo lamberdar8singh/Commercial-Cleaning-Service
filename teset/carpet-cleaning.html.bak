@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Carpet Steam Cleaning Sydney | CleanMate Sydney</title>
+    <meta name="description" content="Professional carpet steam cleaning services in Sydney. Deep extraction, stain removal, and sanitization. Commercial spaces & offices. Book now!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-blue: #2563eb;
+            --primary-purple: #7c3aed;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --dark-blue: #1e293b;
+            --light-gray: #f8fafc;
+            --success-green: #10b981;
+            --danger-red: #ef4444;
+            --warning-orange: #f59e0b;
+            --text-dark: #0f172a;
+            --text-light: #64748b;
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+            --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: white;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header-top {
+            background: linear-gradient(90deg, var(--primary-blue), var(--primary-purple));
+            padding: 12px 0;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .header-buttons {
+            display: flex;
+            flex-direction: row;
+            gap: 12px;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        
+        .btn-header {
+            background: #00bcd4;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: none;
+            font-family: 'Poppins', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(0, 188, 212, 0.25);
+            cursor: pointer;
+            min-width: 140px;
+        }
+        
+        .btn-header:hover {
+            background: #00acc1;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 188, 212, 0.35);
+        }
+
+        /* Navigation */
+        .header-main {
+            background: white;
+            padding: 20px 0;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-1) border-box;
+        }
+        
+        .header-main .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo a {
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s;
+            position: relative;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-1);
+            transition: width 0.3s;
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .dropdown {
+            position: relative;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: white;
+            min-width: 260px;
+            max-height: 500px;
+            overflow-y: auto;
+            box-shadow: var(--shadow-2xl);
+            border-radius: 12px;
+            z-index: 1000;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-top: 15px;
+            border: 1px solid rgba(0,0,0,0.05);
+            animation: dropdownFade 0.3s ease;
+        }
+        
+        @keyframes dropdownFade {
+            from {
+                opacity: 0;
+                transform: translateX(-50%) translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        .dropdown-content a {
+            display: block;
+            padding: 14px 20px;
+            border-bottom: 1px solid #f1f5f9;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+        
+        .dropdown-content a:hover {
+            background: var(--gradient-1);
+            color: white;
+            padding-left: 25px;
+        }
+
+        /* Service Hero Section */
+        .service-hero {
+            background: var(--gradient-1);
+            padding: 100px 0 80px;
+            color: white;
+            position: relative;
+        }
+
+        .service-hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .service-hero h1 {
+            font-size: 48px;
+            margin-bottom: 24px;
+            font-weight: 800;
+        }
+
+        .service-highlights {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .service-highlights span {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 15px;
+            backdrop-filter: blur(5px);
+        }
+
+        .service-intro {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary-blue);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Service Details Section */
+        .service-details {
+            padding: 100px 0;
+            background: var(--light-gray);
+        }
+
+        .service-details h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 60px;
+            color: var(--text-dark);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-item {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.3s;
+        }
+
+        .service-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .service-item h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .service-item ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .service-item li {
+            margin: 10px 0;
+            padding-left: 25px;
+            position: relative;
+            color: var(--text-light);
+        }
+
+        .service-item li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-green);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-top .container {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+
+            .service-hero h1 {
+                font-size: 36px;
+            }
+
+            .service-highlights {
+                gap: 10px;
+            }
+
+            .service-highlights span {
+                font-size: 14px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .service-hero {
+                padding: 60px 0 40px;
+            }
+
+            .service-hero h1 {
+                font-size: 28px;
+            }
+
+            .service-intro {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header (same as main page) -->
+    
+    <!-- Service Hero Section -->
+    <section class="service-hero">
+        <div class="container">
+            <div class="service-hero-content">
+                <h1>Professional Carpet Steam Cleaning</h1>
+                <div class="service-highlights">
+                    <span>✓ Deep Extraction</span>
+                    <span>✓ Stain Removal</span>
+                    <span>✓ Same-Day Service</span>
+                    <span>✓ All Carpet Types</span>
+                </div>
+                <p class="service-intro">Commercial carpet cleaning services using advanced steam technology. Restore your carpets to like-new condition.</p>
+                <div class="cta-buttons">
+                    <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+                    <a href="tel:1300253266" class="btn btn-secondary">Call 1300 253 266</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="service-details">
+        <div class="container">
+            <h2>Our Carpet Cleaning Process</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <div class="service-icon">🧹</div>
+                    <h3>Pre-Treatment</h3>
+                    <ul>
+                        <li>Thorough vacuum</li>
+                        <li>Spot treatment</li>
+                        <li>Stain assessment</li>
+                        <li>Area preparation</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">💨</div>
+                    <h3>Steam Cleaning</h3>
+                    <ul>
+                        <li>Hot water extraction</li>
+                        <li>Deep fiber cleaning</li>
+                        <li>Sanitization</li>
+                        <li>Deodorizing</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">✨</div>
+                    <h3>Finishing</h3>
+                    <ul>
+                        <li>Grooming</li>
+                        <li>Speed drying</li>
+                        <li>Final inspection</li>
+                        <li>Protective treatment</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">🔄</div>
+                    <h3>Maintenance</h3>
+                    <ul>
+                        <li>Care instructions</li>
+                        <li>Spot cleaning tips</li>
+                        <li>Regular maintenance</li>
+                        <li>Schedule planning</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-block">
+        <div class="container">
+            <h2>Why Choose Our Carpet Cleaning?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🌡️</div>
+                    <h3>Hot Water Extraction</h3>
+                    <p>Deep cleaning that removes embedded dirt</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🦠</div>
+                    <h3>Sanitization</h3>
+                    <p>Eliminates bacteria and allergens</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick Dry</h3>
+                    <p>Fast drying technology minimizes downtime</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Eco-Friendly</h3>
+                    <p>Safe cleaning solutions for all environments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-block">
+        <div class="container">
+            <h2>Carpet Cleaning Packages</h2>
+            <div class="pricing-cards">
+                <div class="price-card">
+                    <h3>Small Office</h3>
+                    <div class="price">From $199<span>/service</span></div>
+                    <ul>
+                        <li>Up to 3 rooms</li>
+                        <li>Basic steam clean</li>
+                        <li>Deodorizing</li>
+                        <li>Same day service</li>
+                    </ul>
+                    <a href="#quote" class="btn btn-primary">Get Quote</a>
+                </div>
+                <div class="price-card featured">
+                    <h3>Medium Space</h3>
+                    <div class="price">From $399<span>/service</span></div>
+                    <ul>
+                        <li>Up to 6 rooms</li>
+                        <li>Deep steam clean</li>
+                        <li>Stain treatment</li>
+                        <li>Protective coating</li>
+                    </ul>
+                    <a href="#quote" class="btn btn-primary">Get Quote</a>
+                </div>
+                <div class="price-card">
+                    <h3>Large Area</h3>
+                    <div class="price">Custom<span>/quote</span></div>
+                    <ul>
+                        <li>7+ rooms</li>
+                        <li>Premium service</li>
+                        <li>All treatments</li>
+                        <li>Priority service</li>
+                    </ul>
+                    <a href="#quote" class="btn btn-primary">Get Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section class="quote-section" id="quote">
+        <!-- Quote form (same as main page) -->
+    </section>
+
+    <!-- Footer (same as main page) -->
+</body>
+</html>

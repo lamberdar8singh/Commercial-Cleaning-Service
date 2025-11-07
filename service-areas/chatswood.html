@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Cleaning Services Chatswood | CleanMate Sydney</title>
+    <meta name="description" content="Professional commercial cleaning services in Chatswood. Expert cleaners for retail, office towers, restaurants & more. Available 24/7.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-blue: #2563eb;
+            --primary-purple: #7c3aed;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --dark-blue: #1e293b;
+            --light-gray: #f8fafc;
+            --success-green: #10b981;
+            --danger-red: #ef4444;
+            --warning-orange: #f59e0b;
+            --text-dark: #0f172a;
+            --text-light: #64748b;
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+            --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: white;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header-top {
+            background: linear-gradient(90deg, var(--primary-blue), var(--primary-purple));
+            padding: 12px 0;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Navigation */
+        .header-main {
+            background: white;
+            padding: 20px 0;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-1) border-box;
+        }
+        
+        .header-main .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo a {
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s;
+            position: relative;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-1);
+            transition: width 0.3s;
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .dropdown {
+            position: relative;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: white;
+            min-width: 260px;
+            max-height: 500px;
+            overflow-y: auto;
+            box-shadow: var(--shadow-2xl);
+            border-radius: 12px;
+            z-index: 1000;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-top: 15px;
+            border: 1px solid rgba(0,0,0,0.05);
+            animation: dropdownFade 0.3s ease;
+        }
+        
+        @keyframes dropdownFade {
+            from {
+                opacity: 0;
+                transform: translateX(-50%) translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        .dropdown-content a {
+            display: block;
+            padding: 14px 20px;
+            border-bottom: 1px solid #f1f5f9;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: all 0.3s;
+            font-size: 14px;
+            text-align: left;
+            white-space: nowrap;
+        }
+        
+        .dropdown-content a:hover {
+            background: var(--gradient-1);
+            color: white;
+            padding-left: 25px;
+        }
+
+        /* Area Hero Section */
+        .area-hero {
+            background: var(--gradient-1);
+            padding: 100px 0 80px;
+            color: white;
+            text-align: center;
+        }
+
+        .area-hero h1 {
+            font-size: 48px;
+            margin-bottom: 24px;
+        }
+
+        .area-hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary-blue);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+            
+            .area-hero h1 {
+                font-size: 36px;
+            }
+            
+            .area-hero p {
+                font-size: 18px;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Top -->
+    <div class="header-top">
+        <div class="container">
+            <div>📞 1300 CLEAN ME (1300 253 266) | Available 7 Days | 24/7 Emergency</div>
+        </div>
+    </div>
+
+    <header class="header-main">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html">✨ CleanMate Sydney</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#services">Services ▼</a>
+                        <div class="dropdown-content">
+                            <a href="../services/office-cleaning.html">Office Cleaning</a>
+                            <a href="../services/strata-cleaning.html">Strata Cleaning</a>
+                            <a href="../services/medical-cleaning.html">Medical Practice Cleaning</a>
+                            <a href="../services/retail-cleaning.html">Retail Store Cleaning</a>
+                            <a href="../services/gym-cleaning.html">Gym & Fitness Centre Cleaning</a>
+                            <a href="../services/pressure-washing.html">Pressure Washing</a>
+                            <a href="../services/carpet-cleaning.html">Carpet Steam Cleaning</a>
+                            <a href="../services/eol-cleaning.html">End of Lease Cleaning</a>
+                            <a href="../services/window-cleaning.html">Window Cleaning</a>
+                            <a href="../services/floor-care.html">Hard Floor Scrubbing & Buffing</a>
+                        </div>
+                    </li>
+                    <li><a href="../index.html#pricing">Pricing</a></li>
+                    <li><a href="../index.html#about">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="#areas">Service Areas ▼</a>
+                        <div class="dropdown-content">
+                            <a href="sydney-cbd.html">Sydney CBD</a>
+                            <a href="surry-hills.html">Surry Hills</a>
+                            <a href="pyrmont.html">Pyrmont</a>
+                            <a href="darling-harbour.html">Darling Harbour</a>
+                            <a href="ultimo.html">Ultimo</a>
+                            <a href="haymarket.html">Haymarket</a>
+                            <a href="chatswood.html">Chatswood</a>
+                            <a href="north-sydney.html">North Sydney</a>
+                            <a href="mosman.html">Mosman</a>
+                            <a href="neutral-bay.html">Neutral Bay</a>
+                            <a href="bondi.html">Bondi</a>
+                            <a href="maroubra.html">Maroubra</a>
+                            <a href="coogee.html">Coogee</a>
+                            <a href="parramatta.html">Parramatta</a>
+                            <a href="ryde.html">Ryde</a>
+                            <a href="macquarie-park.html">Macquarie Park</a>
+                            <a href="epping.html">Epping</a>
+                            <a href="bankstown.html">Bankstown</a>
+                            <a href="hurstville.html">Hurstville</a>
+                            <a href="auburn.html">Auburn</a>
+                            <a href="lidcombe.html">Lidcombe</a>
+                            <a href="homebush.html">Homebush</a>
+                            <a href="five-dock.html">Five Dock</a>
+                            <a href="campsie.html">Campsie</a>
+                            <a href="punchbowl.html">Punchbowl</a>
+                        </div>
+                    </li>
+                    <li><a href="../index.html#reviews">Reviews</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Area Hero Section -->
+    <section class="area-hero">
+        <div class="container">
+            <h1>Commercial Cleaning Services in Chatswood</h1>
+            <p>Premium cleaning solutions for Chatswood's business and retail district. Available 24/7.</p>
+            <div class="cta-buttons">
+                <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+                <a href="tel:1300253266" class="btn btn-secondary">Call 1300 253 266</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Area Features -->
+    <section class="area-features">
+        <div class="container">
+            <h2>Why Choose Us in Chatswood</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏢</div>
+                    <h3>Retail Specialists</h3>
+                    <p>Expert cleaning for shopping centers and retail spaces.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>24/7 Service</h3>
+                    <p>Round-the-clock cleaning to suit your business hours.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Local Team</h3>
+                    <p>Experienced cleaners familiar with Chatswood's business district.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💫</div>
+                    <h3>Premium Quality</h3>
+                    <p>High-end cleaning services for premium properties.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local Businesses -->
+    <section class="local-businesses">
+        <div class="container">
+            <h2>Serving Chatswood Businesses</h2>
+            <div class="business-types">
+                <div class="business-type">
+                    <h3>Shopping Centers</h3>
+                    <p>Malls, retail complexes, and arcades</p>
+                </div>
+                <div class="business-type">
+                    <h3>Office Towers</h3>
+                    <p>Corporate buildings and business centers</p>
+                </div>
+                <div class="business-type">
+                    <h3>Restaurants</h3>
+                    <p>Dining establishments and food courts</p>
+                </div>
+                <div class="business-type">
+                    <h3>Medical Facilities</h3>
+                    <p>Medical centers and healthcare practices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Areas We Cover -->
+    <section class="areas-covered">
+        <div class="container">
+            <h2>Key Areas in Chatswood</h2>
+            <div class="areas-grid">
+                <ul>
+                    <li>Victoria Avenue</li>
+                    <li>Anderson Street</li>
+                    <li>Help Street</li>
+                    <li>Railway Street</li>
+                    <li>Spring Street</li>
+                    <li>Albert Avenue</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="quote">
+        <div class="container">
+            <h2>Get Your Free Quote</h2>
+            <p>Premium cleaning solutions for your Chatswood business</p>
+            <a href="tel:1300253266" class="btn btn-primary">Call 1300 253 266</a>
+        </div>
+    </section>
+</body>
+</html>

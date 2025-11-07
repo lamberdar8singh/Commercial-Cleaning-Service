@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Window Cleaning Services Sydney | CleanMate Sydney</title>
+    <meta name="description" content="Professional window cleaning services in Sydney. High-rise certified, streak-free finish. Interior & exterior cleaning. Book now!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-blue: #2563eb;
+            --primary-purple: #7c3aed;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --dark-blue: #1e293b;
+            --light-gray: #f8fafc;
+            --success-green: #10b981;
+            --danger-red: #ef4444;
+            --warning-orange: #f59e0b;
+            --text-dark: #0f172a;
+            --text-light: #64748b;
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+            --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: white;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header-top {
+            background: linear-gradient(90deg, var(--primary-blue), var(--primary-purple));
+            padding: 12px 0;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .header-buttons {
+            display: flex;
+            flex-direction: row;
+            gap: 12px;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        
+        .btn-header {
+            background: #00bcd4;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: none;
+            font-family: 'Poppins', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(0, 188, 212, 0.25);
+            cursor: pointer;
+            min-width: 140px;
+        }
+        
+        .btn-header:hover {
+            background: #00acc1;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 188, 212, 0.35);
+        }
+
+        /* Navigation */
+        .header-main {
+            background: white;
+            padding: 20px 0;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-1) border-box;
+        }
+        
+        .header-main .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo a {
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s;
+            position: relative;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-1);
+            transition: width 0.3s;
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .dropdown {
+            position: relative;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: white;
+            min-width: 260px;
+            max-height: 500px;
+            overflow-y: auto;
+            box-shadow: var(--shadow-2xl);
+            border-radius: 12px;
+            z-index: 1000;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-top: 15px;
+            border: 1px solid rgba(0,0,0,0.05);
+            animation: dropdownFade 0.3s ease;
+        }
+        
+        @keyframes dropdownFade {
+            from {
+                opacity: 0;
+                transform: translateX(-50%) translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        .dropdown-content a {
+            display: block;
+            padding: 14px 20px;
+            border-bottom: 1px solid #f1f5f9;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+        
+        .dropdown-content a:hover {
+            background: var(--gradient-1);
+            color: white;
+            padding-left: 25px;
+        }
+
+        /* Service Hero Section */
+        .service-hero {
+            background: var(--gradient-1);
+            padding: 100px 0 80px;
+            color: white;
+            position: relative;
+        }
+
+        .service-hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .service-hero h1 {
+            font-size: 48px;
+            margin-bottom: 24px;
+            font-weight: 800;
+        }
+
+        .service-highlights {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .service-highlights span {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 15px;
+            backdrop-filter: blur(5px);
+        }
+
+        .service-intro {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary-blue);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Service Details Section */
+        .service-details {
+            padding: 100px 0;
+            background: var(--light-gray);
+        }
+
+        .service-details h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 60px;
+            color: var(--text-dark);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-item {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.3s;
+        }
+
+        .service-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .service-item h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .service-item ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .service-item li {
+            margin: 10px 0;
+            padding-left: 25px;
+            position: relative;
+            color: var(--text-light);
+        }
+
+        .service-item li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-green);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-top .container {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+
+            .service-hero h1 {
+                font-size: 36px;
+            }
+
+            .service-highlights {
+                gap: 10px;
+            }
+
+            .service-highlights span {
+                font-size: 14px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .service-hero {
+                padding: 60px 0 40px;
+            }
+
+            .service-hero h1 {
+                font-size: 28px;
+            }
+
+            .service-intro {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-top">
+        <div class="container">
+            <div>📞 <strong>1300 CLEAN ME (1300 253 266)</strong> | Available 7 Days | 24/7 Emergency</div>
+            <div class="header-buttons">
+                <a href="#quote" class="btn btn-header">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" style="margin-right: 8px;">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                    </svg>
+                    GET A FREE QUOTE
+                </a>
+                <a href="tel:1300253266" class="btn btn-header">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" style="margin-right: 8px;">
+                        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                    </svg>
+                    1300 253 266
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <header class="header-main">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html">✨ CleanMate Sydney</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#services">Services ▼</a>
+                        <div class="dropdown-content">
+                            <a href="office-cleaning.html">Office Cleaning</a>
+                            <a href="strata-cleaning.html">Strata Cleaning</a>
+                            <a href="medical-cleaning.html">Medical Practice Cleaning</a>
+                            <a href="retail-cleaning.html">Retail Store Cleaning</a>
+                            <a href="gym-cleaning.html">Gym & Fitness Centre Cleaning</a>
+                            <a href="pressure-washing.html">Pressure Washing</a>
+                            <a href="carpet-cleaning.html">Carpet Steam Cleaning</a>
+                            <a href="eol-cleaning.html">End of Lease Cleaning</a>
+                            <a href="window-cleaning.html">Window Cleaning</a>
+                            <a href="floor-care.html">Hard Floor Scrubbing & Buffing</a>
+                        </div>
+                    </li>
+                    <li><a href="../index.html#pricing">Pricing</a></li>
+                    <li><a href="../index.html#about">About Us</a></li>
+                    <li><a href="../index.html#areas">Service Areas</a></li>
+                    <li><a href="../index.html#reviews">Reviews</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Service Hero Section -->
+    <section class="service-hero">
+        <div class="container">
+            <div class="service-hero-content">
+                <h1>Professional Window Cleaning Services</h1>
+                <div class="service-highlights">
+                    <span>✓ High-Rise Certified</span>
+                    <span>✓ Streak-Free Finish</span>
+                    <span>✓ Safety Compliant</span>
+                    <span>✓ All Building Types</span>
+                </div>
+                <p class="service-intro">Commercial window cleaning services for buildings of all sizes. Interior and exterior cleaning with professional equipment.</p>
+                <div class="cta-buttons">
+                    <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+                    <a href="tel:1300253266" class="btn btn-secondary">Call 1300 253 266</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="service-details">
+        <div class="container">
+            <h2>Our Window Cleaning Services</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <div class="service-icon">🏢</div>
+                    <h3>Commercial Buildings</h3>
+                    <ul>
+                        <li>Office buildings</li>
+                        <li>High-rise windows</li>
+                        <li>Ground level retail</li>
+                        <li>Multi-story facilities</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">🧰</div>
+                    <h3>Specialized Services</h3>
+                    <ul>
+                        <li>Solar panel cleaning</li>
+                        <li>Skylights</li>
+                        <li>Glass canopies</li>
+                        <li>Glass facades</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">🔧</div>
+                    <h3>Equipment Used</h3>
+                    <ul>
+                        <li>Water-fed poles</li>
+                        <li>Rope access</li>
+                        <li>Lift systems</li>
+                        <li>Safety equipment</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">✨</div>
+                    <h3>Additional Services</h3>
+                    <ul>
+                        <li>Frame cleaning</li>
+                        <li>Screen cleaning</li>
+                        <li>Track cleaning</li>
+                        <li>Glass restoration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section class="safety-block">
+        <div class="container">
+            <h2>Safety First Approach</h2>
+            <div class="safety-grid">
+                <div class="safety-item">
+                    <div class="safety-icon">👷</div>
+                    <h3>Certified Team</h3>
+                    <p>All cleaners are height certified and safety trained</p>
+                </div>
+                <div class="safety-item">
+                    <div class="safety-icon">🛡️</div>
+                    <h3>Insurance Coverage</h3>
+                    <p>Comprehensive insurance for all operations</p>
+                </div>
+                <div class="safety-item">
+                    <div class="safety-icon">📋</div>
+                    <h3>Risk Assessment</h3>
+                    <p>Thorough site assessment before work begins</p>
+                </div>
+                <div class="safety-item">
+                    <div class="safety-icon">⚡</div>
+                    <h3>Modern Equipment</h3>
+                    <p>Latest safety-certified cleaning equipment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-block">
+        <div class="container">
+            <h2>Window Cleaning Packages</h2>
+            <div class="pricing-cards">
+                <div class="price-card">
+                    <h3>Ground Level</h3>
+                    <div class="price">From $149<span>/service</span></div>
+                    <ul>
+                        <li>Up to 20 windows</li>
+                        <li>Ground floor only</li>
+                        <li>Basic clean</li>
+                        <li>Track cleaning</li>
+                    </ul>
+                    <a href="#quote" class="btn btn-primary">Get Quote</a>
+                </div>
+                <div class="price-card featured">
+                    <h3>Multi-Story</h3>
+                    <div class="price">From $399<span>/service</span></div>
+                    <ul>
+                        <li>Up to 50 windows</li>
+                        <li>Up to 3 stories</li>
+                        <li>Full service</li>
+                        <li>Frame cleaning</li>
+                    </ul>
+                    <a href="#quote" class="btn btn-primary">Get Quote</a>
+                </div>
+                <div class="price-card">
+                    <h3>High-Rise</h3>
+                    <div class="price">Custom<span>/quote</span></div>
+                    <ul>
+                        <li>50+ windows</li>
+                        <li>Any height</li>
+                        <li>Complete service</li>
+                        <li>Safety planning</li>
+                    </ul>
+                    <a href="#quote" class="btn btn-primary">Get Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section class="quote-section" id="quote">
+        <!-- Quote form (same as main page) -->
+    </section>
+
+    <!-- Footer (same as main page) -->
+</body>
+</html>

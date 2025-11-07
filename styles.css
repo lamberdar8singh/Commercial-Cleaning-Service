@@ -1,0 +1,75 @@
+/* Global Styles */
+:root {
+    --primary-blue: #2563eb;
+    --primary-purple: #7c3aed;
+    --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    --dark-blue: #1e293b;
+    --light-gray: #f8fafc;
+    --success-green: #10b981;
+    --danger-red: #ef4444;
+    --warning-orange: #f59e0b;
+    --text-dark: #0f172a;
+    --text-light: #64748b;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+    --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+/* Logo styles */
+.logo a {
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 800;
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Hero Section Styles */
+.service-hero-columns {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.service-hero-content {
+    flex: 1 1 50%;
+    text-align: left;
+}
+.service-hero-image {
+    flex: 1 1 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.service-hero-image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: var(--shadow-lg);
+}
+@media (max-width: 900px) {
+    .service-hero-columns {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .service-hero-content, .service-hero-image {
+        flex: 1 1 100%;
+        text-align: center;
+    }
+    .service-hero-image img {
+        max-width: 100%;
+    }
+}
+
+/* Existing styles from index.html */
+/* ... (copy all other styles from index.html) ... */
